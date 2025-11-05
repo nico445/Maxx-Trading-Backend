@@ -1,0 +1,63 @@
+[
+    {
+      "title": "Super Descuento en Electrónica",
+      "description": "Aprovecha hasta un 50% de descuento en gadgets y accesorios.",
+      "imageUrl": "https://example.com/images/ad1.jpg",
+      "redirectUrl": "https://example.com/ofertas",
+      "startDate": "2025-03-01T00:00:00.000Z",
+      "endDate": "2025-03-10T23:59:59.000Z",
+      "views": 1200,
+      "clicks": 300,
+      "createdAt": "2025-02-25T12:00:00.000Z",
+      "updatedAt": "2025-02-26T15:30:00.000Z"
+    },
+    {
+      "title": "Nuevo Smartphone 2025",
+      "description": "Descubre el último modelo con tecnología avanzada.",
+      "imageUrl": "https://example.com/images/ad2.jpg",
+      "redirectUrl": "https://example.com/smartphone2025",
+      "startDate": "2025-03-05T00:00:00.000Z",
+      "endDate": "2025-03-20T23:59:59.000Z",
+      "views": 850,
+      "clicks": 120,
+      "createdAt": "2025-02-28T09:00:00.000Z",
+      "updatedAt": "2025-02-28T14:00:00.000Z"
+    },
+    {
+      "title": "Viaja con Descuento",
+      "description": "Hasta 30% de descuento en boletos de avión a destinos seleccionados.",
+      "imageUrl": "https://example.com/images/ad3.jpg",
+      "redirectUrl": "https://example.com/viajes",
+      "startDate": "2025-04-01T00:00:00.000Z",
+      "endDate": "2025-04-15T23:59:59.000Z",
+      "views": 650,
+      "clicks": 200,
+      "createdAt": "2025-03-10T10:00:00.000Z",
+      "updatedAt": "2025-03-12T18:00:00.000Z"
+    },
+    {
+      "title": "Cursos Online Gratis",
+      "description": "Aprende nuevas habilidades con cursos certificados sin costo.",
+      "imageUrl": "https://example.com/images/ad4.jpg",
+      "redirectUrl": "https://example.com/cursos",
+      "startDate": "2025-03-15T00:00:00.000Z",
+      "endDate": "2025-04-01T23:59:59.000Z",
+      "views": 1000,
+      "clicks": 450,
+      "createdAt": "2025-03-05T11:30:00.000Z",
+      "updatedAt": "2025-03-08T17:45:00.000Z"
+    },
+    {
+      "title": "Suscripción Premium a Mitad de Precio",
+      "description": "Obtén acceso exclusivo a contenido premium con 50% de descuento.",
+      "imageUrl": "https://example.com/images/ad5.jpg",
+      "redirectUrl": "https://example.com/premium",
+      "startDate": "2025-03-10T00:00:00.000Z",
+      "endDate": "2025-03-25T23:59:59.000Z",
+      "views": 700,
+      "clicks": 180,
+      "createdAt": "2025-03-01T13:15:00.000Z",
+      "updatedAt": "2025-03-04T16:20:00.000Z"
+    }
+  ]
+  

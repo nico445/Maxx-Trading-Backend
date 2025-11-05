@@ -1,0 +1,23 @@
+{
+  "compilerOptions": {
+    "target": "ES2022", // El nivel de JavaScript que TypeScript generará (ES2022 soporta Node.js moderno)
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "resolvePackageJsonImports": true,
+    "resolvePackageJsonExports": true,
+    "strict": true, // Activa todas las comprobaciones estrictas de TypeScript
+    "esModuleInterop": true,
+    "allowJs": true,
+    "forceConsistentCasingInFileNames": true, // Asegura consistencia en el uso de mayúsculas/minúsculas en nombres de archivos
+    "skipLibCheck": true, // Omite la verificación de tipos en los archivos `.d.ts` (opcional, para acelerar la compilación)
+    "outDir": "./dist", // Carpeta donde se generará el código transpilado
+    "rootDir": "./src", // Carpeta donde se encuentra tu código fuente
+    "resolveJsonModule": true, // Permite importar archivos `.json`
+    "types": ["node", "express"], // Incluye los tipos de Node.js y Express
+    "typeRoots": ["./node_modules/@types"],
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true
+  },
+  "include": ["src/**/*.ts"], // Archivos TypeScript que serán compilados
+  "exclude": ["node_modules", "dist"] // Archivos/carpetas a excluir de la compilación
+}
